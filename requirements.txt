@@ -1,0 +1,10 @@
+torch>=1.12.0
+torchvision
+facenet-pytorch
+timm
+numpy
+opencv-python
+pandas
+scipy
+networkx
+requests
